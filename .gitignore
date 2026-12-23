@@ -1,0 +1,47 @@
+# dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# build output
+dist/
+build/
+
+# logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local tooling (팀 공용 보안 설정인 .claude/settings.json, .claude/hooks/ 는 올린다)
+.claude/settings.local.json
+
+# --- data (samples/ 의 가짜 데이터만 허용) ---
+data/raw/
+pgdata/
+*.dump
+*.csv
+*.tsv
+*.jsonl
+*.ndjson
+*.xlsx
+*.xls
+!samples/**/*.csv
+!samples/**/*.jsonl
+
+# --- team data security (do not remove) ---
+_private/
+.env
+.env.*
+!.env.example
+*.parquet
+*.feather
+*.joblib
+*.pkl
+*.pickle
